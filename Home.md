@@ -21,3 +21,8 @@ $ node server
 ```
 $ electron .
 ```
+
+## Packaging The Client
+```
+electron-packager . —all Quizzly
+```
