@@ -24,5 +24,5 @@ $ electron .
 
 ## Packaging The Client
 ```
-electron-packager . —all Quizzly
+$ electron-packager . —all Quizzly
 ```
